@@ -13,4 +13,3 @@ resource "aws_instance" "myec2"{
         project = "mars"
     }
 }
- 
