@@ -55,7 +55,7 @@ variable "vpc_security_group_ids" {
 variable "tags" {
   type = map(string)
   description = "Tags to be applied to the instance"    
-  default = tags {
+  default = {
     Name       = "myec2instance"
     name       = "sujit"
     department = "IT"
