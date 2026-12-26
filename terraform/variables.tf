@@ -33,7 +33,7 @@ variable "tags" {
   type        = map(string)
   description = "Tags to be applied to the instance"
   default = {
-    Name       = "myec2instance"
+    Name       = "terraform-practice-ec2"
     name       = "sujit"
     department = "IT"
     project    = "mars"
